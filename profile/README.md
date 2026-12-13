@@ -24,8 +24,9 @@ Govern change. On infrastructure you own.
 |---|---|
 | **[omnigraph](https://github.com/ModernRelay/omnigraph)** | Lakehouse-native graph database for context assembly & multi-agent coordination. Git-style branching, multimodal retrieval, policy-as-code, object-storage native. |
 | **[omnigraph-ts](https://github.com/ModernRelay/omnigraph-ts)** | TypeScript SDK for the Omnigraph HTTP API. |
-| **[omnigraph-py](https://github.com/ModernRelay/omnigraph-python)** | Python SDK for the Omnigraph HTTP API |
-| **[omnigraph-cookbooks](https://github.com/ModernRelay/omnigraph-cookbooks)** | Graph starters and skills built for Omnigraph, including an AI-industry-intelligence reference starter. |
+| **[omnigraph-python](https://github.com/ModernRelay/omnigraph-python)** | Python SDK for the Omnigraph HTTP API. |
+| **[omnigraph-studio](https://github.com/ModernRelay/omnigraph-studio)** | Desktop app for exploring graphs, running queries and reviewing changes. |
+| **[omnigraph-cookbooks](https://github.com/ModernRelay/omnigraph-cookbooks)** | Ready-to-run graphs with schemas, seed data and queries. |
 
 ## Get started
 
@@ -34,7 +35,7 @@ Govern change. On infrastructure you own.
 curl -fsSL https://raw.githubusercontent.com/ModernRelay/omnigraph/main/scripts/install.sh | bash
 ```
 
-Then explore the **[Omnigraph quickstart](https://github.com/ModernRelay/omnigraph)** and the
+Then explore the **[Omnigraph quickstart](https://github.com/ModernRelay/omnigraph/blob/main/docs/user/quickstart.md)** and the
 **[cookbooks](https://github.com/ModernRelay/omnigraph-cookbooks)** for ready-to-run graph starters.
 
 <hr>
