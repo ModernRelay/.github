@@ -3,11 +3,14 @@
 This repository holds public reusable GitHub Actions workflows for
 ModernRelay repositories.
 
-Current workflows:
+## Shared workflows
 
 - `.github/workflows/omnigraph-ci.yml`
 - `.github/workflows/omnigraph-package.yml`
 
-`ModernRelay/omnigraph` uses these workflows for public CI and packaging.
+For current Omnigraph builds, see the engine repository's own
+[CI](https://github.com/ModernRelay/omnigraph/blob/main/.github/workflows/ci.yml)
+and [packaging](https://github.com/ModernRelay/omnigraph/blob/main/.github/workflows/package.yml)
+workflows.
 `ModernRelay/omnigraph-platform` remains private and owns Terraform, deploy
 automation, and environment-specific runbooks.
